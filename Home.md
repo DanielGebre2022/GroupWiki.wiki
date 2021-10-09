@@ -11,7 +11,7 @@ This is our first project for the quarter and it is to familiarize ourselves som
 
 [Huy's page](https://github.com/DanielGebre2022/GroupWiki/wiki/Huy's-Page)
 
-Austin's page.
+[Austin's page](https://github.com/DanielGebre2022/GroupWiki/wiki/Austin's-Page)
 
 [Abu's page](https://github.com/DanielGebre2022/GroupWiki/wiki/Abu's-Page)
 
