@@ -13,6 +13,6 @@ Huy's page.
 
 Austin's page.
 
-Abu's page.
+[Abu's page](https://github.com/DanielGebre2022/GroupWiki/wiki/Abu's-Page)
 
  
