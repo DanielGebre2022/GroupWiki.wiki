@@ -9,7 +9,7 @@ This is our first project for the quarter and it is to familiarize ourselves som
 
 [Daniel's page](https://github.com/DanielGebre2022/GroupWiki/wiki/Daniel's-Page)
 
-Huy's page.
+[Huy's page](https://github.com/DanielGebre2022/GroupWiki/wiki/Huy's-Page)
 
 Austin's page.
 
