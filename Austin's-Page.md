@@ -1,4 +1,4 @@
-Common examples of Ai technology that is frequently interacted with
+Frequented Examples of Artificial Intelligence
 
 Internet
 -	Most commonly, using the internet is when most people will come across modern usage of AI systems. These can include search engines, targeted ads, and recommendation systems. Some examples would include Google, Bing, DuckDuckGo and many other internet search engines. Recommendation systems will typically be encountered on social media when you want to find related content, be it videos on YouTube, or similar posts on Twitter or Facebook. Targeted ads will be everywhere, AI software will analyze your past viewing preferences and try to interpret what ads would be most effective on the viewer.
