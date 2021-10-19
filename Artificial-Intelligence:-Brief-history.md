@@ -22,7 +22,7 @@ In the summer of 1956 a now infamous meeting of mathematicians and computer scie
   The other branch that rose to prominence in the years following the Dartmouth meeting is the "connectionist" or Neural Networks.
 Neural Networks consist of an input layer an output layer and any number of hidden layers in between. Input layer is where the neural network receives data represented as numbers. Virtually anything can be represented as numbers. Each neuron does a mathematical operation and sends its result to EVERY neuron in the next layer. Each neuron is receiving data weighing that data with pre determined weights and passing its result to the next layer. Deep Learning is deeper neural networks with more hidden layers. Deeper neural networks are capable of solving more complex problems but require more computing power and the answers are harder to explain or make sense of.
 
-# Advantages of Neural Networks:
+## Advantages of Neural Networks:
   - They can deal with messy unstructured data.
   - The input is stored in its own networks not a database hence the loss of data does not affect it.
 
