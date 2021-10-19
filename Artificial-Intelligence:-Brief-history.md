@@ -7,13 +7,13 @@
 
 # Symbolic A.I.: Representing real world objects as symbols.
 ![](https://github.com/DanielGebre2022/GroupWiki/blob/main/wiki_images/Symbolic_ai_lady.jpeg)
-   Symbolic A.I. was the first branch to truly develop and become recognized. It required no training, no massive data and no guesswork. It represented problems using symbols and uses logic to search for solutions. Similar way of looking at it would be to look at it would be to look at symbols as nouns and relations as verbs or adjectives. This is how siri works. It leverages something known as a "knowledge base" or a collection of all true things. When you ask siri a question she recognizes the nouns and verbs then looks for them in the knowledge base. Symbolic A.I. use symbols relations and logical connectives to make "sentences" called propositions. Next you can figure out if the propositions are true or not using a tool called a "truth table". 
+   Symbolic A.I. was the first branch to truly develop and become recognized. It required no training, no massive data and no guesswork. It represented problems using symbols and uses logic to search for solutions. Similar way of looking at it would be to look at it would be to look at symbols as nouns and relations as verbs or adjectives. This is how [siri](https://magoosh.com/data-science/siri-work-science-behind-siri/) works. It leverages something known as a "knowledge base" or a collection of all true things. When you ask siri a question she recognizes the nouns and verbs then looks for them in the knowledge base. Symbolic A.I. use symbols relations and logical connectives to make "sentences" called [propositions](https://www.educba.com/propositional-logic-in-ai/). Next you can figure out if the propositions are true or not using a tool called a "truth table". 
 
 ## Some Advantages of Symbolic A.I.:
   - A human expert can easily define and redefine the  propositional logic in an expert system.
   - Expert systems make conclusions based on logic and reason, not just trial and error guesses like neural networks.
   - An expert System can "explain" a decision based on which parts were evaluated as true or false. So it can Show why an auto loan 
-  was approved or denied or it can explain a diagnosis it made to a doctor.  
+  was approved or denied or it can explain a [diagnosis](https://link.springer.com/article/10.1007/s12553-021-00555-5) it made to a doctor.  
 
 
 
