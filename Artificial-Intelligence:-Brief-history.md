@@ -1,4 +1,5 @@
 # Birth Of A.I.:
+![Founding Fathers of A.I.](https://github.com/DanielGebre2022/GroupWiki/blob/main/wiki_images/founding_fathers.jpeg)
 
 
   In the summer of 1956 a now infamous meeting of mathematicians and computer science majors occurred on the the top floor of the building that housed the math department at Dartmouth University. This is the officially recognized birth of A.I. as we know it today. A young professor at Dartmouth by the name of John McCarthy has been credited with coining the term "Artificial Intelligence". The years after this meeting also gave rise to the two distinct groups of A.I. researchers known as "symbolists" and the "connectionists".
