@@ -4,7 +4,7 @@ There are four types of artificial intelligence: reactive machines, limited memo
 
 ****Reactive machines****
 
-The most basic types of AI systems are purely reactive, and have the ability neither to form memories nor to use past experiences to inform current decisions.Deep Blue can identify the pieces on a chess board and know how each moves. It can make predictions about what moves might be next for it and its opponent. And it can choose the most optimal moves from among the possibilities. This type of intelligence involves the computer perceiving the world directly and acting on what it sees. It doesn’t rely on an internal concept of the world. In a seminal paper, AI researcher Rodney Brooks argued that we should only build machines like this.
+The most basic types of AI systems are purely reactive, and have the ability neither to form memories nor to use past experiences to inform current decisions.Deep Blue can identify the pieces on a chess board and know how each moves. It can make predictions about what moves might be next for it and its opponent. 
 
 ****Limited memory****
 
@@ -16,4 +16,4 @@ We might stop here, and call this point the important divide between the machine
 
 Self-awareness
 
-The final step of AI development is to build systems that can form representations about themselves. Ultimately, we AI researchers will have to not only understand consciousness, but build machines that have it. This is, in a sense, an extension of the “theory of mind” possessed by Type III artificial intelligences. Consciousness is also called “self-awareness” for a reason. Conscious beings are aware of themselves, know about their internal states, and are able to predict feelings of others. We assume someone honking behind us in traffic is angry or impatient, because that’s how we feel when we honk at others. Without a theory of mind, we could not make those sorts of inferences.
+The final step of AI development is to build systems that can form representations about themselves. Ultimately, we AI researchers will have to not only understand consciousness, but build machines that have it. This is, in a sense, an extension of the “theory of mind” possessed by Type III artificial intelligences. 
