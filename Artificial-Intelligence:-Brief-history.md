@@ -4,8 +4,9 @@
 In the summer of 1956 a now infamous meeting of mathematicians and computer science majors occurred on the the top floor of the building that housed the math department at Dartmouth University. This is the officially recognized birth of A.I. as we know it today. A young professor at Dartmouth by the name of John McCarthy has been credited with coining the term "Artificial Intelligence". The years after this meeting also gave rise to the two distinct groups of A.I. researchers known as "symbolists" and the "connectionists".
 
 
-![](https://github.com/DanielGebre2022/GroupWiki/blob/main/wiki_images/Symbolic_ai_lady.jpeg)
+
 # Symbolic A.I.: Representing real world objects as symbols.
+![](https://github.com/DanielGebre2022/GroupWiki/blob/main/wiki_images/Symbolic_ai_lady.jpeg)
    Symbolic A.I. was the first branch to truly develop and become recognized. It required no training, no massive data and no guesswork. It represented problems using symbols and uses logic to search for solutions. Similar way of looking at it would be to look at it would be to look at symbols as nouns and relations as verbs or adjectives. This is how siri works. It leverages something known as a "knowledge base" or a collection of all true things. When you ask siri a question she recognizes the nouns and verbs then looks for them in the knowledge base. Symbolic A.I. use symbols relations and logical connectives to make "sentences" called propositions. Next you can figure out if the propositions are true or not using a tool called a "truth table". 
 
 # Some Advantages of Symbolic A.I.:
@@ -15,8 +16,9 @@ In the summer of 1956 a now infamous meeting of mathematicians and computer scie
   was approved or denied or it can explain a diagnosis it made to a doctor.  
 
 
-![](https://github.com/DanielGebre2022/GroupWiki/blob/main/wiki_images/real-neural-network.png)
+
 # Connectionist/Neural Networks:
+![](https://github.com/DanielGebre2022/GroupWiki/blob/main/wiki_images/real-neural-network.png)
   The other branch that rose to prominence in the years following the Dartmouth meeting is the "connectionist" or Neural Networks.
 Neural Networks consist of an input layer an output layer and any number of hidden layers in between. Input layer is where the neural network receives data represented as numbers. Virtually anything can be represented as numbers. Each neuron does a mathematical operation and sends its result to EVERY neuron in the next layer. Each neuron is receiving data weighing that data with pre determined weights and passing its result to the next layer. Deep Learning is deeper neural networks with more hidden layers. Deeper neural networks are capable of solving more complex problems but require more computing power and the answers are harder to explain or make sense of.
 
