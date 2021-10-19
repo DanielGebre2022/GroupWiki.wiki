@@ -6,5 +6,4 @@ In the 20th century, people had created programs that help computers learn. If a
 
 Nowadays, with the evolution of technologies and algorithms, engineers can train AI much more effectively. The massive computing power has enabled AI to learn more with less time. In other words, if a human can only study one study case at a time, an AI can learn enormous study cases simultaneously. AI can learn things that take years to learn in just hours as long as engineers provide them with good algorithms and study cases. AI can do a lot of things much better than we can. Indeed, many fields like logistics depend on AI to operate and make profits. 
 
-To sum up, scientists and engineers have made the dream of thinking machines real. AI has changed the face of the earth and become a significant thrust of modern society. In the future, AI will become more and more essential to the world. 
-To sum up, scientists and engineers have made the dream of thinking machines real. AI has changed the face of the earth and become a significant thrust of modern society. In the future, AI will become more and more essential to the world. 
+To sum up, scientists and engineers have made the dream of thinking machines real. AI has changed the face of the earth and become a significant thrust of modern society. In the future, AI will become more and more essential to the world.
