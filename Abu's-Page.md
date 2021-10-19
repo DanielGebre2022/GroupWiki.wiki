@@ -1,1 +1,0 @@
-The different type of AI
