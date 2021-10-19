@@ -34,3 +34,5 @@ Neural Networks consist of an input layer an output layer and any number of hidd
 
   Despite recent gains A.I. is still a long way off of even having the intelligence or learning capacity of a toddler. Also Deep learning systems are built for very narrow tasks. Notably learning something new requires a machine completely erase everything it knows about the old task known in the community as "catastrophic forgetting". Don't misunderstand me Artificial intelligence is here to stay because of the efficiency it provides business but the kind of fluid dynamic intelligence capable of adapting to the unpredictable real world, Intelligence that can be applied to any domain or task, is not currently available. Neither does it appear to be on the horizon, although no timelines can be given on such a thing. You never know how much you don't know. One theory being humans do not have to develop A.I. all the way to super-intelligence. Just get it to the point where it is slightly smarter than a human and then have it create a more capable version of itself. Then have the new version create a more capable version. Repeat repeat repeat....   
 
+
+
