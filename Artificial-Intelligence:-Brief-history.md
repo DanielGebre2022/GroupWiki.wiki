@@ -28,7 +28,7 @@ Neural Networks consist of an input layer an output layer and any number of hidd
   - The input is stored in its own networks not a database hence the loss of data does not affect it.
 
 
-# A.I. Progression Timeline:
+# A.I. Progression:
 
  The first widespread adoption of A.I. was in the early 80's with the use of "expert systems", namely systems that encoded the knowledge of a specific discipline such as law or medicine. The lure of potential commercial application attracted investment and spurred growth. That era of growth was short lived as the market for expert systems crashed due to requiring specialized (expensive) hardware that simply could not compete with the cheaper desktop computers becoming increasingly popular at the time. While cheap abundant computers spelled disaster for expert systems it was a boon for deep neural networks. Suddenly the computing resources necessary to run deep neural networks were available. All that was lacking was the data. The explosion of the world wide web took care of that. another development was the development of GPU's or Graphics Processing Units to do the heavy lifting in game development. Company's such as [Nvidia](https://www.nvidia.com/en-us/) were leaders in this realm This technology was repurposed by the A.I. community and has been integral to recent progress. 
 
