@@ -9,7 +9,7 @@ In the summer of 1956 a now infamous meeting of mathematicians and computer scie
 ![](https://github.com/DanielGebre2022/GroupWiki/blob/main/wiki_images/Symbolic_ai_lady.jpeg)
    Symbolic A.I. was the first branch to truly develop and become recognized. It required no training, no massive data and no guesswork. It represented problems using symbols and uses logic to search for solutions. Similar way of looking at it would be to look at it would be to look at symbols as nouns and relations as verbs or adjectives. This is how siri works. It leverages something known as a "knowledge base" or a collection of all true things. When you ask siri a question she recognizes the nouns and verbs then looks for them in the knowledge base. Symbolic A.I. use symbols relations and logical connectives to make "sentences" called propositions. Next you can figure out if the propositions are true or not using a tool called a "truth table". 
 
-# Some Advantages of Symbolic A.I.:
+## Some Advantages of Symbolic A.I.:
   - A human expert can easily define and redefine the  propositional logic in an expert system.
   - Expert systems make conclusions based on logic and reason, not just trial and error guesses like neural networks.
   - An expert System can "explain" a decision based on which parts were evaluated as true or false. So it can Show why an auto loan 
