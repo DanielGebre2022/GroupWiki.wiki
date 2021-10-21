@@ -1,4 +1,4 @@
-****Type Of Artificial Intelligence.****
+[Type Of Artificial Intelligence ](https://www.govtech.com/computing/understanding-the-four-types-of-artificial-intelligence.html)****Type Of Artificial Intelligence.****
 
 There are four types of artificial intelligence: reactive machines, limited memory, theory of mind and self-awareness.
 
