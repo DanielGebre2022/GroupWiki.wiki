@@ -2,7 +2,7 @@
 
 There are four types of artificial intelligence: reactive machines, limited memory, theory of mind and self-awareness.
 
-****[Reactive machines](https://codeburst.io/four-types-of-ai-6aab2ce57c19)****
+****Reactive machines****
 
 The most basic types of AI systems are purely reactive, and have the ability neither to form memories nor to use past experiences to inform current decisions.Deep Blue can identify the pieces on a chess board and know how each moves. It can make predictions about what moves might be next for it and its opponent. 
 
